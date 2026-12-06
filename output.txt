@@ -1,0 +1,30 @@
+Rows: 36 missing raw cells: 0
+National counts: {'undertrials': 434302, 'convicts': 133415, 'population': 573220, 'capacity': 436266}
+Weighted rate: 131.39%; median local rate: 110.07%
+         state  population   rate
+ Uttar Pradesh      121609 179.89
+         Bihar       64914 135.95
+Madhya Pradesh       48857 164.42
+   Maharashtra       41070 161.42
+        Punjab       30801 115.99
+Roll-up and pivot:
+        undertrials  convicts  population  capacity
+group                                             
+State       411547    131029      547421    420367
+UT           22755      2386       25799     15899
+Slice/dice: ['Assam', 'Bihar', 'Chhattisgarh', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Jharkhand', 'Madhya Pradesh', 'Maharashtra', 'Meghalaya', 'Mizoram', 'Punjab', 'Sikkim', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal']
+Drill-down, Haryana: [{'undertrials': 19279, 'convicts': 5957, 'population': 25471, 'capacity': 20953}]
+Composition chi-square 2871.19, df 1 p < 0.001
+State/UT rate ANOVA F 2.073, p 0.159
+Outlier counts: IQR 0 Z-score 0
+Quartile bin means: [54.99, 100.46, 120.85, 164.51]
+Pearson r (count pair): 0.851
+Training/test: 27 9
+Mean masked training MAE: 10160.56
+Median masked training MAE: 9617.44
+kNN masked training MAE: 2525.15
+Regression masked training MAE: 4249.25
+Holdout MAE 7280.5; training-median baseline 25453.3
+PC1 variance share 0.939; cluster sizes [13, 7, 7]
+Supervised cut points: [ 3078.5  9795.  21214.5]
+Median Haar contrast: 2022.7
